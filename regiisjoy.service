@@ -1,0 +1,12 @@
+[Unit]
+Description=RegiisJoy Virtual Xbox 360 Controller
+After=multi-user.target
+
+[Service]
+Type=simple
+ExecStart=/usr/bin/python3 /home/deck/.local/bin/regiisjoy_x360.py
+Restart=always
+RestartSec=2
+
+[Install]
+WantedBy=multi-user.target
